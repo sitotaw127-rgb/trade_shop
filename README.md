@@ -2,12 +2,12 @@
 
 A bilingual (**Amharic & English**) desktop Point of Sale (POS), Inventory Management, and Sales Reporting application built with Python. Designed for retail shops and small businesses in Ethiopia to track stock, process sales in Ethiopian Birr (ETB / ብር), calculate net profit automatically, and export reports to Excel.
 
----
-
 ## ✨ Key Features
 
 ### 📊 Real-Time Dashboard
 * **Inventory Overview:** Displays the total number of distinct product types currently in stock (`በመጋዘን ያሉ የእቃ ዓይነቶች`).
+* - **Inventory & Stock Tracking:** Add, update, and monitor available products, unit prices, and remaining stock quantities in real time.
+
 * **Total Revenue (`ጠቅላላ ሽያጭ`):** Tracks cumulative sales revenue in Birr (`ብር`).
 * **Net Profit (`ጠቅላላ የተጣራ ትርፍ`):** Automatically calculates profit based on buying and selling prices.
 
@@ -25,19 +25,18 @@ A bilingual (**Amharic & English**) desktop Point of Sale (POS), Inventory Manag
 
 ### 3. 📈 Sales History & Reporting (`የሽያጭ ታሪክ እና ሪፖርት`)
 * Full audit log of every transaction including Sale ID, Date & Time, Item Name, Quantity Sold, Total Price, and Net Profit.
-* **One-Click Excel Export (`ሪፖርቱን ወደ Excel አውርድ`):** Export complete sales and profit reports to an Excel spreadsheet for accounting and record-keeping.
+* - **Sales & Transaction Recording:** Process customer sales quickly and maintain accurate daily revenue records.
 
----
+* **One-Click Excel Export (`ሪፖርቱን ወደ Excel አውርድ`):** Export complete sales and profit reports to an Excel spreadsheet for accounting and record-keeping.
+* **User-Friendly Desktop Interface:** Simple and clean graphical interface designed for fast daily shop operations.
+- **Automated Calculations:** Automatically computes total prices, balances, and daily sales summaries to prevent manual errors.
+
 
 ## 🛠️ Built With
 * **Python 3**
 * **Tkinter (`ttk`)** – Graphical User Interface (GUI)
 * **SQLite3** – Local relational database storage
 * **OpenPyXL / Pandas** – Excel report generation
-
----
---
-
 ## 📸 Screenshots
 
 ### 1. POS / Make Sale (ሽያጭ መመዝገቢያ)
@@ -52,15 +51,7 @@ A bilingual (**Amharic & English**) desktop Point of Sale (POS), Inventory Manag
 
 A Python-based desktop application built to help retail shops and small businesses manage daily sales, track product inventory, monitor stock levels, and record business transactions efficiently.
 
-## ✨ Key Features
-- **Inventory & Stock Tracking:** Add, update, and monitor available products, unit prices, and remaining stock quantities in real time.
-- **Sales & Transaction Recording:** Process customer sales quickly and maintain accurate daily revenue records.
-- **User-Friendly Desktop Interface:** Simple and clean graphical interface designed for fast daily shop operations.
-- **Automated Calculations:** Automatically computes total prices, balances, and daily sales summaries to prevent manual errors.
 
-## 🛠️ Technologies Used
-- **Language:** Python
-- **Interface:** Tkinter / CustomTkinter
 
 ## 👨‍💻 Author
 **Sitotaw Workie Amsalu**  
