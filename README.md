@@ -48,6 +48,25 @@ A bilingual (**Amharic & English**) desktop Point of Sale (POS), Inventory Manag
 
 ### 3. Sales Report (የሽያጭ ታሪክ እና ሪፖርት)
 ![Sales Report Screen](Sales%20Report.png)
+# Trade & Shop Management System (Python)
+
+A Python-based desktop application built to help retail shops and small businesses manage daily sales, track product inventory, monitor stock levels, and record business transactions efficiently.
+
+## ✨ Key Features
+- **Inventory & Stock Tracking:** Add, update, and monitor available products, unit prices, and remaining stock quantities in real time.
+- **Sales & Transaction Recording:** Process customer sales quickly and maintain accurate daily revenue records.
+- **User-Friendly Desktop Interface:** Simple and clean graphical interface designed for fast daily shop operations.
+- **Automated Calculations:** Automatically computes total prices, balances, and daily sales summaries to prevent manual errors.
+
+## 🛠️ Technologies Used
+- **Language:** Python
+- **Interface:** Tkinter / CustomTkinter
+
+## 👨‍💻 Author
+**Sitotaw Workie Amsalu**  
+- **Portfolio:** [sitotaw127-rgb.github.io/Sitotaw-portfolio](https://github.io)  
+- **GitHub:** [@sitotaw127-rgb](https://github.com)
+
 
 
 
