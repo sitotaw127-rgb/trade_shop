@@ -36,6 +36,18 @@ A bilingual (**Amharic & English**) desktop Point of Sale (POS), Inventory Manag
 * **OpenPyXL / Pandas** – Excel report generation
 
 ---
+---
+
+## 📸 Screenshots
+
+### 1. POS / Make Sale (ሽያጭ መመዝገቢያ)
+![POS Screen](POS.png)
+
+### 2. Inventory Management (የመጋዘን እቃዎች)
+![Inventory Screen](Inventory.png)
+
+### 3. Sales Report (የሽያጭ ታሪክ እና ሪፖርት)
+![Sales Report Screen](Sales%20Report.png)
 
 
 
