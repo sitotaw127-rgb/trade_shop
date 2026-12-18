@@ -36,7 +36,7 @@ A bilingual (**Amharic & English**) desktop Point of Sale (POS), Inventory Manag
 * **OpenPyXL / Pandas** – Excel report generation
 
 ---
----
+--
 
 ## 📸 Screenshots
 
